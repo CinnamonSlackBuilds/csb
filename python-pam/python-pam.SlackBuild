@@ -25,7 +25,7 @@
 PRGNAM=python-pam
 VERSION=${VERSION:-2.1.1}
 COMMITVER=94b9b112207b1c5a0c4748e783a56cc619d08d61
-BUILD=${BUILD:-1}
+BUILD=${BUILD:-2}
 TAG=${TAG:-_csb}
 
 if [ -z "$ARCH" ]; then
